@@ -8,7 +8,7 @@ The CBS problem can be defined formally as follows. Let $G=(V,E)$ be a finite un
 
 $$Cbs(G,\varphi)=\sum\limits_{(u,v)\in E}|\varphi(u)-\varphi(v)|_n,$$ 
 
-where $|x|_n=\min\{\,|x|, n-|x|\,\}$ (with $1\leq |x| \leq n - 1$) is called the *cyclic distance*, and the label associated to vertex $u$ is denoted $\varphi(u)$. 
+where $|x|_n=\min\\{|x|, n-|x|\\}$ (with $1\leq |x| \leq n - 1$) is called the *cyclic distance*, and the label associated to vertex $u$ is denoted $\varphi(u)$. 
 
 The CBS problem consists in finding the optimal embedding $\varphi^\ast$, such that $Cbs(G,\varphi^\ast)$ is minimum.
 
